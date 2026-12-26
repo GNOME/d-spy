@@ -1,7 +1,6 @@
 # Azerbaijani translation for d-spy.
 # Copyright (C) 2025 d-spy's COPYRIGHT HOLDER
 # This file is distributed under the same license as the d-spy package.
-# Ramal Rəhimov <jhonaluman@gmail.com>,  2025.
 # Ramal Rahimov <jhonaluman@gmail.com>, 2026.
 #
 msgid ""
@@ -9,7 +8,7 @@ msgstr ""
 "Project-Id-Version: d-spy main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/d-spy/issues\n"
 "POT-Creation-Date: 2026-10-13 13:41+0000\n"
-"PO-Revision-Date: 2026-12-26 04:15+0300\n"
+"PO-Revision-Date: 2026-12-26 04:35+0300\n"
 "Last-Translator: Ramal Rahimov <jhonaluman@gmail.com>\n"
 "Language-Team: Azerbaijan Linux Community <https://azelinux.com>\n"
 "Language: az\n"
@@ -32,7 +31,7 @@ msgstr "dspy;dbus;"
 
 #: data/org.gnome.dspy.desktop.in.in:17
 msgid "New Window"
-msgstr "Yeni Pəncərə"
+msgstr "Yeni pəncərə"
 
 #. developer_name tag deprecated with Appstream 1.0
 #: data/org.gnome.dspy.metainfo.xml.in.in:7 data/org.gnome.dspy.metainfo.xml.in.in:9
@@ -45,11 +44,11 @@ msgstr "D-Bus bağlantılarını təhlil et"
 
 #: data/org.gnome.dspy.metainfo.xml.in.in:18
 msgid "D-Spy is a simple tool to explore D-Bus connections."
-msgstr "D-Spy, D-Bus bağlantılarını araşdırmaq üçün sadə bir alətdir."
+msgstr "D-Spy D-Bus bağlantılarını araşdırmaq üçün sadə alətdir."
 
 #: data/org.gnome.dspy.metainfo.xml.in.in:29
 msgid "D-Spy Interface"
-msgstr "D-Spy İnterfeysi"
+msgstr "D-Spy interfeysi"
 
 #: data/org.gnome.dspy.metainfo.xml.in.in:63
 msgid "spy"
@@ -69,11 +68,11 @@ msgstr "proqramlaşdırma"
 
 #: src/dspy-connection.c:510
 msgid "System Bus"
-msgstr "Sistem Şini"
+msgstr "Sistem şini"
 
 #: src/dspy-connection.c:513
 msgid "Session Bus"
-msgstr "Sessiya Şini"
+msgstr "Seans şini"
 
 #. translators: PID refers to "process identifier"
 #: src/dspy-name.c:497
@@ -109,7 +108,7 @@ msgstr "[%s] massivi"
 
 #: src/dspy-window.c:228
 msgid "Accessibility Bus"
-msgstr "Əlçatanlıq Şini"
+msgstr "Əlçatanlıq şini"
 
 #: src/dspy-window.c:510
 msgid "Methods"
@@ -125,7 +124,7 @@ msgstr "Siqnallar"
 
 #: src/dspy-window.c:541
 msgid "Copied to Clipboard"
-msgstr "Buferə kopyalandı"
+msgstr "Mübadilə buferinə kopyalandı"
 
 #: src/dspy-window.c:602 src/dspy-window.c:647
 msgid "Property was set, but the service owner has changed"
@@ -167,11 +166,11 @@ msgstr "Bağlantılar"
 
 #: src/dspy-window.ui:165
 msgid "Bus Names"
-msgstr "Şin Adları"
+msgstr "Şin adları"
 
 #: src/dspy-window.ui:206 src/dspy-window.ui:374 src/dspy-window.ui:577 src/dspy-window.ui:724
 msgid "Filter…"
-msgstr "Filtr…"
+msgstr "Süz…"
 
 #: src/dspy-window.ui:326
 msgid "Objects"
@@ -187,7 +186,7 @@ msgstr "İnterfeyslər"
 
 #: src/dspy-window.ui:518
 msgid "Explore Objects"
-msgstr "Obyektləri Araşdır"
+msgstr "Obyektləri araşdırın"
 
 #: src/dspy-window.ui:519
 msgid "Select a bus to explore objects"
@@ -203,7 +202,7 @@ msgstr "Təfərrüatlar"
 
 #: src/dspy-window.ui:895
 msgid "Explore Interfaces"
-msgstr "İnterfeysləri Araşdır"
+msgstr "İnterfeysləri araşdırın"
 
 #: src/dspy-window.ui:896
 msgid "Select an object to explore members"
@@ -215,7 +214,7 @@ msgstr "Şin"
 
 #: src/dspy-window.ui:961 src/dspy-window.ui:1188 src/dspy-window.ui:1349
 msgid "Bus Name"
-msgstr "Şin Adı"
+msgstr "Şin adı"
 
 #: src/dspy-window.ui:975 src/dspy-window.ui:1202 src/dspy-window.ui:1363
 msgid "Owner"
@@ -223,7 +222,7 @@ msgstr "Sahib"
 
 #: src/dspy-window.ui:989 src/dspy-window.ui:1216 src/dspy-window.ui:1377
 msgid "Object Path"
-msgstr "Obyekt Yolu"
+msgstr "Obyekt yolu"
 
 #: src/dspy-window.ui:1003 src/dspy-window.ui:1230 src/dspy-window.ui:1391
 msgid "Interface"
@@ -235,7 +234,7 @@ msgstr "Xüsusiyyət"
 
 #: src/dspy-window.ui:1035
 msgid "Type Signature"
-msgstr "Tip İmzası"
+msgstr "Növ imzası"
 
 #: src/dspy-window.ui:1049
 msgid "Value"
@@ -275,15 +274,15 @@ msgstr "Parametrlər"
 
 #: src/dspy-window.ui:1437
 msgid "Return Type"
-msgstr "Qaytarma Tipi"
+msgstr "Qaytarılan növ"
 
 #: src/dspy-window.ui:1475
 msgid "Call Method"
-msgstr "Metodu Çağır"
+msgstr "Metodu çağır"
 
 #: src/dspy-window.ui:1491
 msgid "Cancel"
-msgstr "Ləğv et"
+msgstr "İmtina et"
 
 #: src/dspy-window.ui:1508
 msgid "Result"
@@ -299,35 +298,35 @@ msgstr "Müddət"
 
 #: src/dspy-window.ui:1550
 msgid "Minimum Duration"
-msgstr "Minimum Müddət"
+msgstr "Minimum müddət"
 
 #: src/dspy-window.ui:1556
 msgid "Maximum Duration"
-msgstr "Maksimum Müddət"
+msgstr "Maksimum müddət"
 
 #: src/dspy-window.ui:1585
 msgid "New Connection"
-msgstr "Yeni Bağlantı"
+msgstr "Yeni bağlantı"
 
 #: src/dspy-window.ui:1596
 msgid "Bus Address"
-msgstr "Şin Ünvanı"
+msgstr "Şin ünvanı"
 
 #: src/dspy-window.ui:1607
 msgid "Connect"
-msgstr "Bağlan"
+msgstr "Qoşul"
 
 #: src/dspy-window.ui:1628
 msgid "_New Window"
-msgstr "_Yeni Pəncərə"
+msgstr "_Yeni pəncərə"
 
 #: src/dspy-window.ui:1634
 msgid "Connect to Other _Bus"
-msgstr "Başqa _Şinə Bağlan"
+msgstr "Başqa _şinə qoşul"
 
 #: src/dspy-window.ui:1640
 msgid "_About D-Spy"
-msgstr "D-Spy _Haqqında"
+msgstr "D-Spy _haqqında"
 
 #: src/main.c:132
 msgid "translator-credits"
@@ -339,4 +338,4 @@ msgstr "Yeni pəncərə aç"
 
 #: src/main.c:155
 msgid "Print version information and exit"
-msgstr "Versiya məlumatını çap et və çıx"
+msgstr "Versiya məlumatını göstər və çıx"
