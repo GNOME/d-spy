@@ -5,10 +5,10 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: d-spy gnome-48\n"
+"Project-Id-Version: d-spy main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/d-spy/issues\n"
-"POT-Creation-Date: 2026-03-16 21:12+0000\n"
-"PO-Revision-Date: 2026-04-24 12:01+0200\n"
+"POT-Creation-Date: 2026-10-13 13:41+0000\n"
+"PO-Revision-Date: 2026-12-26 16:37+0100\n"
 "Last-Translator: Peter Mráz <etkinator@gmail.com>\n"
 "Language-Team: Slovak <sk@li.org>\n"
 "Language: sk\n"
@@ -38,6 +38,7 @@ msgstr "Nové okno"
 
 #. developer_name tag deprecated with Appstream 1.0
 #: data/org.gnome.dspy.metainfo.xml.in.in:7
+#: data/org.gnome.dspy.metainfo.xml.in.in:9
 msgid "Christian Hergert"
 msgstr "Christian Hergert"
 
@@ -47,11 +48,28 @@ msgstr "Analyzuje spojenia so zbernicou D-BUS"
 
 #: data/org.gnome.dspy.metainfo.xml.in.in:18
 msgid "D-Spy is a simple tool to explore D-Bus connections."
-msgstr "D-špión je jednoduchý nástroj na preskúmanie spojení so zbernicou D-Bus."
+msgstr ""
+"D-špión je jednoduchý nástroj na preskúmanie spojení so zbernicou D-Bus."
 
 #: data/org.gnome.dspy.metainfo.xml.in.in:29
 msgid "D-Spy Interface"
 msgstr "Rozhranie programu D-špión"
+
+#: data/org.gnome.dspy.metainfo.xml.in.in:63
+msgid "spy"
+msgstr "špión"
+
+#: data/org.gnome.dspy.metainfo.xml.in.in:64
+msgid "D-Bus"
+msgstr "D-Bus"
+
+#: data/org.gnome.dspy.metainfo.xml.in.in:65
+msgid "inspect"
+msgstr "preskúmať"
+
+#: data/org.gnome.dspy.metainfo.xml.in.in:66
+msgid "development"
+msgstr "vývoj"
 
 #: src/dspy-connection.c:510
 msgid "System Bus"
@@ -83,7 +101,7 @@ msgstr "iba zápis"
 msgid "read-only"
 msgstr "iba čítanie"
 
-#: src/dspy-property.c:207
+#: src/dspy-property.c:234
 msgid "Error"
 msgstr "Chyba"
 
@@ -93,29 +111,59 @@ msgstr "Chyba"
 msgid "Array of [%s]"
 msgstr "Pole typu [%s]"
 
-#: src/dspy-window.c:137
+#: src/dspy-window.c:228
 msgid "Accessibility Bus"
 msgstr "Zbernica sprístupnenia"
 
-#: src/dspy-window.c:406
+#: src/dspy-window.c:510
 msgid "Methods"
 msgstr "Metódy"
 
-#: src/dspy-window.c:408
+#: src/dspy-window.c:512
 msgid "Properties"
 msgstr "Vlastnosti"
 
-#: src/dspy-window.c:410
+#: src/dspy-window.c:514
 msgid "Signals"
 msgstr "Signály"
 
-#: src/dspy-window.c:437
+#: src/dspy-window.c:541
 msgid "Copied to Clipboard"
 msgstr "Skopírované do schránky"
 
-#: src/dspy-window.c:524 src/dspy-window.c:534 src/dspy-window.c:543
+#: src/dspy-window.c:602 src/dspy-window.c:647
+msgid "Property was set, but the service owner has changed"
+msgstr "Vlastnosť sa nastavila, ale vlastník služby sa zmenil"
+
+#: src/dspy-window.c:633
+#, c-format
+msgid "Failed to set property: %s"
+msgstr "Nepodarilo sa nastaviť vlastnosť: %s"
+
+#: src/dspy-window.c:661
+#, c-format
+msgid "Property was set, but could not be read back: %s"
+msgstr "Vlastnosť sa nastavila, ale jej hodnotu sa nepodarilo znova načítať: %s"
+
+#: src/dspy-window.c:667
+msgid "Property updated"
+msgstr "Vlastnosť bola aktualizovaná"
+
+#: src/dspy-window.c:694
+msgid "The D-Bus connection or service owner is unavailable"
+msgstr "Pripojenie k zbernici D-Bus alebo vlastník služby nie je dostupný"
+
+#: src/dspy-window.c:725
+msgid "Setting property…"
+msgstr "Nastavuje sa vlastnosť…"
+
+#: src/dspy-window.c:813 src/dspy-window.c:823 src/dspy-window.c:832
 msgid "msec"
 msgstr "ms"
+
+#: src/dspy-window.c:984
+msgid "Write-only property"
+msgstr "Vlastnosť iba na zápis"
 
 #: src/dspy-window.ui:62
 msgid "Connections"
@@ -152,7 +200,7 @@ msgid "Select a bus to explore objects"
 msgstr "Zvoľte zbernicu na preskúmanie objektov"
 
 #: src/dspy-window.ui:680 src/dspy-window.ui:871 src/dspy-window.ui:915
-#: src/dspy-window.ui:1103 src/dspy-window.ui:1264
+#: src/dspy-window.ui:1142 src/dspy-window.ui:1303
 msgid "Members"
 msgstr "Súčasti"
 
@@ -168,23 +216,23 @@ msgstr "Preskúmanie rozhraní"
 msgid "Select an object to explore members"
 msgstr "Zvoľte objekt na preskúmanie súčastí"
 
-#: src/dspy-window.ui:948 src/dspy-window.ui:1136 src/dspy-window.ui:1297
+#: src/dspy-window.ui:948 src/dspy-window.ui:1175 src/dspy-window.ui:1336
 msgid "Bus"
 msgstr "Zbernica"
 
-#: src/dspy-window.ui:961 src/dspy-window.ui:1149 src/dspy-window.ui:1310
+#: src/dspy-window.ui:961 src/dspy-window.ui:1188 src/dspy-window.ui:1349
 msgid "Bus Name"
 msgstr "Názov zbernice"
 
-#: src/dspy-window.ui:975 src/dspy-window.ui:1163 src/dspy-window.ui:1324
+#: src/dspy-window.ui:975 src/dspy-window.ui:1202 src/dspy-window.ui:1363
 msgid "Owner"
 msgstr "Vlastník"
 
-#: src/dspy-window.ui:989 src/dspy-window.ui:1177 src/dspy-window.ui:1338
+#: src/dspy-window.ui:989 src/dspy-window.ui:1216 src/dspy-window.ui:1377
 msgid "Object Path"
 msgstr "Cesta objektu"
 
-#: src/dspy-window.ui:1003 src/dspy-window.ui:1191 src/dspy-window.ui:1352
+#: src/dspy-window.ui:1003 src/dspy-window.ui:1230 src/dspy-window.ui:1391
 msgid "Interface"
 msgstr "Rozhranie"
 
@@ -200,81 +248,97 @@ msgstr "Typ podpisu"
 msgid "Value"
 msgstr "Hodnota"
 
-#: src/dspy-window.ui:1209
+#: src/dspy-window.ui:1089
+msgid "Set Property"
+msgstr "Nastaviť vlastnosť"
+
+#: src/dspy-window.ui:1090
+msgid "Enter a value in GVariant text format, such as 'hello', true, or 42."
+msgstr "Zadajte hodnotu v textovom formáte GVariant, napríklad 'hello', true alebo 42."
+
+#: src/dspy-window.ui:1094
+msgid "New Value"
+msgstr "Nová hodnota"
+
+#: src/dspy-window.ui:1112
+msgid "Set"
+msgstr "Nastaviť"
+
+#: src/dspy-window.ui:1248
 msgid "Signal"
 msgstr "Signál"
 
-#: src/dspy-window.ui:1223
+#: src/dspy-window.ui:1262
 msgid "Signature"
 msgstr "Podpis"
 
-#: src/dspy-window.ui:1370
+#: src/dspy-window.ui:1409
 msgid "Method"
 msgstr "Metóda"
 
-#: src/dspy-window.ui:1384 src/dspy-window.ui:1414
+#: src/dspy-window.ui:1423 src/dspy-window.ui:1453
 msgid "Parameters"
 msgstr "Parametre"
 
-#: src/dspy-window.ui:1398
+#: src/dspy-window.ui:1437
 msgid "Return Type"
 msgstr "Návratový typ"
 
-#: src/dspy-window.ui:1436
+#: src/dspy-window.ui:1475
 msgid "Call Method"
 msgstr "Metóda volania"
 
-#: src/dspy-window.ui:1452
+#: src/dspy-window.ui:1491
 msgid "Cancel"
 msgstr "Zrušiť"
 
-#: src/dspy-window.ui:1469
+#: src/dspy-window.ui:1508
 msgid "Result"
 msgstr "Výsledok"
 
-#: src/dspy-window.ui:1501
+#: src/dspy-window.ui:1540
 msgid "Statistics"
 msgstr "Štatistiky"
 
-#: src/dspy-window.ui:1505
+#: src/dspy-window.ui:1544
 msgid "Duration"
 msgstr "Trvanie"
 
-#: src/dspy-window.ui:1511
+#: src/dspy-window.ui:1550
 msgid "Minimum Duration"
 msgstr "Minimálne trvanie"
 
-#: src/dspy-window.ui:1517
+#: src/dspy-window.ui:1556
 msgid "Maximum Duration"
 msgstr "Maximálne trvanie"
 
-#: src/dspy-window.ui:1546
+#: src/dspy-window.ui:1585
 msgid "New Connection"
 msgstr "Nové pripojenie"
 
-#: src/dspy-window.ui:1557
+#: src/dspy-window.ui:1596
 msgid "Bus Address"
 msgstr "Adresa zbernice"
 
-#: src/dspy-window.ui:1568
+#: src/dspy-window.ui:1607
 msgid "Connect"
 msgstr "Pripojiť"
 
-#: src/dspy-window.ui:1589
+#: src/dspy-window.ui:1628
 msgid "_New Window"
 msgstr "_Nové okno"
 
-#: src/dspy-window.ui:1595
+#: src/dspy-window.ui:1634
 msgid "Connect to Other _Bus"
 msgstr "Pripojenie k inej _zbernici"
 
-#: src/dspy-window.ui:1601
+#: src/dspy-window.ui:1640
 msgid "_About D-Spy"
 msgstr "_O programe D-špión"
 
 #: src/main.c:132
 msgid "translator-credits"
-msgstr ""
+msgstr "Peter Mráz <etkinator@gmail.com>"
 
 #: src/main.c:154
 msgid "Open a new window"
